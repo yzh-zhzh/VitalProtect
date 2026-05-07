@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "339890216541",
+    "project_id": "vitalprotect-2520",
+    "storage_bucket": "vitalprotect-2520.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:339890216541:android:db5fd9c94016f74ed437b4",
+        "android_client_info": {
+          "package_name": "com.example.vitalprotect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHoouygAheSlMv8Ly8CSJMzHaDQME-E8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

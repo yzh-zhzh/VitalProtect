@@ -1,0 +1,31 @@
+name: vitalprotect
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.0       # For managing state (Live data)
+  fl_chart: ^0.66.0      # For the cool medical graphs
+  url_launcher: ^6.2.0   # For Phone Calls and Emails
+  intl: ^0.19.0          # For date formatting
+  mailer: ^6.0.0
+  http: ^1.2.0
+  google_fonts: ^6.1.0   # For modern typography
+  google_generative_ai: ^0.4.0
+  firebase_core: ^4.4.0
+  cloud_firestore: ^6.1.2
+  health: ^13.0.0
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
